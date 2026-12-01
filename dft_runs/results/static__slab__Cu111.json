@@ -1,0 +1,15 @@
+{
+  "id": "static__slab__Cu111",
+  "kind": "static",
+  "system": "slab",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Cu111.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "energy": -253.23385234,
+  "wall_s": 1030.498681306839,
+  "ncores": 48
+}

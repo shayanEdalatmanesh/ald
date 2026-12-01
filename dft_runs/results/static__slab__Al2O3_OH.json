@@ -1,0 +1,15 @@
+{
+  "id": "static__slab__Al2O3_OH",
+  "kind": "static",
+  "system": "slab",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Al2O3_OH.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "energy": -783.96249826,
+  "wall_s": 284.116929769516,
+  "ncores": 48
+}
