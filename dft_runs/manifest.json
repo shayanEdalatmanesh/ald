@@ -1,1 +1,1475 @@
-
+[
+  {
+    "id": "static__slab__Al2O3_OH",
+    "kind": "static",
+    "system": "slab",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Al2O3_OH.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH"
+  },
+  {
+    "id": "relax__slab__Al2O3_OH",
+    "kind": "relax",
+    "system": "slab",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Al2O3_OH.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH"
+  },
+  {
+    "id": "static__slab__Cu111",
+    "kind": "static",
+    "system": "slab",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Cu111.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111"
+  },
+  {
+    "id": "relax__slab__Cu111",
+    "kind": "relax",
+    "system": "slab",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Cu111.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111"
+  },
+  {
+    "id": "static__mol__TMA",
+    "kind": "static",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TMA.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "TMA"
+  },
+  {
+    "id": "relax__mol__TMA",
+    "kind": "relax",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TMA.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "TMA"
+  },
+  {
+    "id": "static__mol__AlCl3",
+    "kind": "static",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__AlCl3.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "AlCl3"
+  },
+  {
+    "id": "relax__mol__AlCl3",
+    "kind": "relax",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__AlCl3.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "AlCl3"
+  },
+  {
+    "id": "static__mol__TiCl4",
+    "kind": "static",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TiCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "TiCl4"
+  },
+  {
+    "id": "relax__mol__TiCl4",
+    "kind": "relax",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TiCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "TiCl4"
+  },
+  {
+    "id": "static__mol__ZrCl4",
+    "kind": "static",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__ZrCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "ZrCl4"
+  },
+  {
+    "id": "relax__mol__ZrCl4",
+    "kind": "relax",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__ZrCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "ZrCl4"
+  },
+  {
+    "id": "static__mol__HfCl4",
+    "kind": "static",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__HfCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "HfCl4"
+  },
+  {
+    "id": "relax__mol__HfCl4",
+    "kind": "relax",
+    "system": "mol",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__HfCl4.extxyz",
+    "kpts": [
+      1,
+      1,
+      1
+    ],
+    "precursor": "HfCl4"
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__018",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__018.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__018",
+    "rank": 0
+  },
+  {
+    "id": "relax__Al2O3_OH__AlCl3__018",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__018.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__018",
+    "rank": 0
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__012",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__012.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__012",
+    "rank": 1
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__005",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__005.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__005",
+    "rank": 2
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__009",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__009.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__009",
+    "rank": 3
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__001",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__001.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__001",
+    "rank": 4
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__014",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__014.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__014",
+    "rank": 5
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__028",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__028.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__028",
+    "rank": 6
+  },
+  {
+    "id": "static__Al2O3_OH__AlCl3__020",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__020.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "AlCl3",
+    "mlip_id": "Al2O3_OH__AlCl3__020",
+    "rank": 7
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__002",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__002.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__002",
+    "rank": 0
+  },
+  {
+    "id": "relax__Al2O3_OH__HfCl4__002",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__002.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__002",
+    "rank": 0
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__025",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__025.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__025",
+    "rank": 1
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__006",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__006.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__006",
+    "rank": 2
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__001",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__001.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__001",
+    "rank": 3
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__019.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__019",
+    "rank": 4
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__004",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__004.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__004",
+    "rank": 5
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__003",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__003.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__003",
+    "rank": 6
+  },
+  {
+    "id": "static__Al2O3_OH__HfCl4__015",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__015.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "HfCl4",
+    "mlip_id": "Al2O3_OH__HfCl4__015",
+    "rank": 7
+  },
+  {
+    "id": "static__Al2O3_OH__TMA__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__019.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__019",
+    "rank": 0
+  },
+  {
+    "id": "relax__Al2O3_OH__TMA__019",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__019.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__019",
+    "rank": 0
+  },
+  {
+    "id": "static__Al2O3_OH__TMA__017",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__017.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__017",
+    "rank": 1
+  },
+  {
+    "id": "static__Al2O3_OH__TMA__015",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__015.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__015",
+    "rank": 2
+  },
+  {
+    "id": "static__Al2O3_OH__TMA__008",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__008.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__008",
+    "rank": 3
+  },
+  {
+    "id": "static__Al2O3_OH__TMA__007",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__007.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TMA",
+    "mlip_id": "Al2O3_OH__TMA__007",
+    "rank": 4
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__013",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__013.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__013",
+    "rank": 0
+  },
+  {
+    "id": "relax__Al2O3_OH__TiCl4__013",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__013.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__013",
+    "rank": 0
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__029",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__029.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__029",
+    "rank": 1
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__019.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__019",
+    "rank": 2
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__011",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__011.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__011",
+    "rank": 3
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__022",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__022.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__022",
+    "rank": 4
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__026",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__026.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__026",
+    "rank": 5
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__005",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__005.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__005",
+    "rank": 6
+  },
+  {
+    "id": "static__Al2O3_OH__TiCl4__001",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__001.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "TiCl4",
+    "mlip_id": "Al2O3_OH__TiCl4__001",
+    "rank": 7
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__002",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__002.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__002",
+    "rank": 0
+  },
+  {
+    "id": "relax__Al2O3_OH__ZrCl4__002",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__002.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__002",
+    "rank": 0
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__011",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__011.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__011",
+    "rank": 1
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__022",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__022.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__022",
+    "rank": 2
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__026",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__026.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__026",
+    "rank": 3
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__016",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__016.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__016",
+    "rank": 4
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__007",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__007.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__007",
+    "rank": 5
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__005",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__005.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__005",
+    "rank": 6
+  },
+  {
+    "id": "static__Al2O3_OH__ZrCl4__020",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__020.extxyz",
+    "kpts": [
+      3,
+      3,
+      1
+    ],
+    "surface": "Al2O3_OH",
+    "precursor": "ZrCl4",
+    "mlip_id": "Al2O3_OH__ZrCl4__020",
+    "rank": 7
+  },
+  {
+    "id": "static__Cu111__AlCl3__001",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__001.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__001",
+    "rank": 0
+  },
+  {
+    "id": "relax__Cu111__AlCl3__001",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__001.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__001",
+    "rank": 0
+  },
+  {
+    "id": "static__Cu111__AlCl3__025",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__025.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__025",
+    "rank": 1
+  },
+  {
+    "id": "static__Cu111__AlCl3__004",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__004.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__004",
+    "rank": 2
+  },
+  {
+    "id": "static__Cu111__AlCl3__009",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__009.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__009",
+    "rank": 3
+  },
+  {
+    "id": "static__Cu111__AlCl3__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__019.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__019",
+    "rank": 4
+  },
+  {
+    "id": "static__Cu111__AlCl3__002",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__002.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__002",
+    "rank": 5
+  },
+  {
+    "id": "static__Cu111__AlCl3__021",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__021.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__021",
+    "rank": 6
+  },
+  {
+    "id": "static__Cu111__AlCl3__028",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__028.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "AlCl3",
+    "mlip_id": "Cu111__AlCl3__028",
+    "rank": 7
+  },
+  {
+    "id": "static__Cu111__HfCl4__004",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__004.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__004",
+    "rank": 0
+  },
+  {
+    "id": "relax__Cu111__HfCl4__004",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/restart__Cu111__HfCl4__004.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__004",
+    "rank": 0
+  },
+  {
+    "id": "static__Cu111__HfCl4__010",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__010.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__010",
+    "rank": 1
+  },
+  {
+    "id": "static__Cu111__HfCl4__013",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__013.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__013",
+    "rank": 2
+  },
+  {
+    "id": "static__Cu111__HfCl4__012",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__012.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__012",
+    "rank": 3
+  },
+  {
+    "id": "static__Cu111__HfCl4__025",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__025.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__025",
+    "rank": 4
+  },
+  {
+    "id": "static__Cu111__HfCl4__014",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__014.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__014",
+    "rank": 5
+  },
+  {
+    "id": "static__Cu111__HfCl4__023",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__023.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__023",
+    "rank": 6
+  },
+  {
+    "id": "static__Cu111__HfCl4__000",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__HfCl4__000.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "HfCl4",
+    "mlip_id": "Cu111__HfCl4__000",
+    "rank": 7
+  },
+  {
+    "id": "static__Cu111__TMA__029",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__029.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__029",
+    "rank": 0
+  },
+  {
+    "id": "relax__Cu111__TMA__029",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__029.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__029",
+    "rank": 0
+  },
+  {
+    "id": "static__Cu111__TMA__003",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__003.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__003",
+    "rank": 1
+  },
+  {
+    "id": "static__Cu111__TMA__004",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__004.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__004",
+    "rank": 2
+  },
+  {
+    "id": "static__Cu111__TMA__010",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__010.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__010",
+    "rank": 3
+  },
+  {
+    "id": "static__Cu111__TMA__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__019.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__019",
+    "rank": 4
+  },
+  {
+    "id": "static__Cu111__TMA__014",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__014.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__014",
+    "rank": 5
+  },
+  {
+    "id": "static__Cu111__TMA__011",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__011.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__011",
+    "rank": 6
+  },
+  {
+    "id": "static__Cu111__TMA__013",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__013.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TMA",
+    "mlip_id": "Cu111__TMA__013",
+    "rank": 7
+  },
+  {
+    "id": "static__Cu111__TiCl4__021",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__021.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__021",
+    "rank": 0
+  },
+  {
+    "id": "relax__Cu111__TiCl4__021",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__021.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__021",
+    "rank": 0
+  },
+  {
+    "id": "static__Cu111__TiCl4__022",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__022.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__022",
+    "rank": 1
+  },
+  {
+    "id": "static__Cu111__TiCl4__016",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__016.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__016",
+    "rank": 2
+  },
+  {
+    "id": "static__Cu111__TiCl4__029",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__029.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__029",
+    "rank": 3
+  },
+  {
+    "id": "static__Cu111__TiCl4__002",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__002.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__002",
+    "rank": 4
+  },
+  {
+    "id": "static__Cu111__TiCl4__015",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__015.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__015",
+    "rank": 5
+  },
+  {
+    "id": "static__Cu111__TiCl4__024",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__024.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__024",
+    "rank": 6
+  },
+  {
+    "id": "static__Cu111__TiCl4__019",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TiCl4__019.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "TiCl4",
+    "mlip_id": "Cu111__TiCl4__019",
+    "rank": 7
+  },
+  {
+    "id": "static__Cu111__ZrCl4__024",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__024.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__024",
+    "rank": 0
+  },
+  {
+    "id": "relax__Cu111__ZrCl4__024",
+    "kind": "relax",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__024.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__024",
+    "rank": 0
+  },
+  {
+    "id": "static__Cu111__ZrCl4__008",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__008.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__008",
+    "rank": 1
+  },
+  {
+    "id": "static__Cu111__ZrCl4__011",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__011.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__011",
+    "rank": 2
+  },
+  {
+    "id": "static__Cu111__ZrCl4__006",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__006.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__006",
+    "rank": 3
+  },
+  {
+    "id": "static__Cu111__ZrCl4__004",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__004.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__004",
+    "rank": 4
+  },
+  {
+    "id": "static__Cu111__ZrCl4__025",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__025.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__025",
+    "rank": 5
+  },
+  {
+    "id": "static__Cu111__ZrCl4__018",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__018.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__018",
+    "rank": 6
+  },
+  {
+    "id": "static__Cu111__ZrCl4__021",
+    "kind": "static",
+    "system": "ads",
+    "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__021.extxyz",
+    "kpts": [
+      4,
+      4,
+      1
+    ],
+    "surface": "Cu111",
+    "precursor": "ZrCl4",
+    "mlip_id": "Cu111__ZrCl4__021",
+    "rank": 7
+  }
+]
