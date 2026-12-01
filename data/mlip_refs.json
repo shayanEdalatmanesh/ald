@@ -1,0 +1,48 @@
+{
+  "slab": {
+    "Al2O3_OH": {
+      "energy": -784.1349914283533,
+      "converged": true,
+      "nsteps": 74,
+      "time_s": 4.0942542552948
+    },
+    "Cu111": {
+      "energy": -275.0735041682034,
+      "converged": true,
+      "nsteps": 2,
+      "time_s": 0.09801149368286133
+    }
+  },
+  "mol": {
+    "TMA": {
+      "energy": -63.824327974748314,
+      "converged": true,
+      "nsteps": 9,
+      "time_s": 0.27442431449890137
+    },
+    "AlCl3": {
+      "energy": -14.622631105197492,
+      "converged": true,
+      "nsteps": 2,
+      "time_s": 0.07765769958496094
+    },
+    "TiCl4": {
+      "energy": -23.424427561985322,
+      "converged": true,
+      "nsteps": 2,
+      "time_s": 0.07731294631958008
+    },
+    "ZrCl4": {
+      "energy": -24.727304121412672,
+      "converged": true,
+      "nsteps": 2,
+      "time_s": 0.07657361030578613
+    },
+    "HfCl4": {
+      "energy": -26.481823673883703,
+      "converged": true,
+      "nsteps": 2,
+      "time_s": 0.07619261741638184
+    }
+  }
+}
