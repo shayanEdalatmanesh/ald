@@ -27,6 +27,27 @@ metal surface, and to predict oxide-versus-metal selectivity, without running DF
 
 ![parity](figures/parity.png)
 
+## Selectivity
+
+Selectivity = E_ads(Al₂O₃) − E_ads(Cu); positive means the precursor binds more strongly on Cu.
+"Best" is the lowest-energy configuration; DFT values are full PBE-D3 relaxations of the top MLIP
+candidate.
+
+| Precursor | MLIP Al₂O₃ | MLIP Cu | DFT Al₂O₃ | DFT Cu | MLIP selectivity | DFT selectivity |
+|---|---|---|---|---|---|---|
+| AlCl₃ | −2.15 | −3.13 | −2.43 | −1.92 | +0.98 | **−0.51** |
+| HfCl₄ | −0.82 | −2.37 | −1.11 | −1.57 | +1.55 | +0.46 |
+| TMA | −0.25 | −2.68 | −0.20 | −1.23 | +2.42 | +1.03 |
+| TiCl₄ | −0.72 | −2.86 | −0.58 | −1.83 | +2.14 | +1.25 |
+| ZrCl₄ | −0.93 | −2.82 | −1.11 | −1.77 | +1.89 | +0.65 |
+
+AlCl₃ is the only precursor that prefers the oxide in DFT. It is a flat, strongly Lewis-acidic molecule
+that forms an Al–O adduct with the surface, while the tetrahedral MCl₄ molecules only physisorb on the
+fully OH-covered surface. The MLIP preserves the *order* of selectivity across precursors fairly
+well (only the top two swap), but not its magnitude or, for AlCl₃, its sign.
+
+![selectivity](figures/selectivity.png)
+
 ## Cost
 
 - MLIP: 300 relaxations in 0.65 GPU-hours (one A100), about 8 s per relaxation
