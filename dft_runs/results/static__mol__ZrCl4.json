@@ -1,0 +1,15 @@
+{
+  "id": "static__mol__ZrCl4",
+  "kind": "static",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__ZrCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "ZrCl4",
+  "energy": -24.86187506,
+  "wall_s": 41.021050453186035,
+  "ncores": 48
+}

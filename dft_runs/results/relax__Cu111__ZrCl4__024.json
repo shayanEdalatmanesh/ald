@@ -1,0 +1,18 @@
+{
+  "id": "relax__Cu111__ZrCl4__024",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__ZrCl4__024.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "precursor": "ZrCl4",
+  "mlip_id": "Cu111__ZrCl4__024",
+  "rank": 0,
+  "energy": -279.87026478,
+  "wall_s": 34774.02520489693,
+  "ncores": 48
+}

@@ -1,0 +1,15 @@
+{
+  "id": "relax__mol__TMA",
+  "kind": "relax",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TMA.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "TMA",
+  "energy": -63.76111105,
+  "wall_s": 111.18721079826355,
+  "ncores": 48
+}

@@ -1,1 +1,18 @@
-
+{
+  "id": "relax__Al2O3_OH__AlCl3__018",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__018.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "AlCl3",
+  "mlip_id": "Al2O3_OH__AlCl3__018",
+  "rank": 0,
+  "energy": -801.16922753,
+  "wall_s": 7439.967647314072,
+  "ncores": 48
+}

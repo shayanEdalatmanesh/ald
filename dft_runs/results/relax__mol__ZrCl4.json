@@ -1,0 +1,15 @@
+{
+  "id": "relax__mol__ZrCl4",
+  "kind": "relax",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__ZrCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "ZrCl4",
+  "energy": -24.86187506,
+  "wall_s": 42.20313286781311,
+  "ncores": 48
+}

@@ -1,0 +1,18 @@
+{
+  "id": "static__Al2O3_OH__TiCl4__001",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TiCl4__001.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "TiCl4",
+  "mlip_id": "Al2O3_OH__TiCl4__001",
+  "rank": 7,
+  "energy": -807.63852759,
+  "wall_s": 375.61221528053284,
+  "ncores": 48
+}

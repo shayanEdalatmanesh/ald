@@ -1,0 +1,15 @@
+{
+  "id": "static__mol__HfCl4",
+  "kind": "static",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__HfCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "HfCl4",
+  "energy": -26.36961023,
+  "wall_s": 41.01082634925842,
+  "ncores": 48
+}

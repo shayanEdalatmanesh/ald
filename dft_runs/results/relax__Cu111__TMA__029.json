@@ -1,0 +1,18 @@
+{
+  "id": "relax__Cu111__TMA__029",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__029.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "precursor": "TMA",
+  "mlip_id": "Cu111__TMA__029",
+  "rank": 0,
+  "energy": -318.22943807,
+  "wall_s": 73954.90684008598,
+  "ncores": 48
+}

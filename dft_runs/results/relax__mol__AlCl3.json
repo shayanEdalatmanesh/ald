@@ -1,0 +1,15 @@
+{
+  "id": "relax__mol__AlCl3",
+  "kind": "relax",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__AlCl3.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "AlCl3",
+  "energy": -14.75642448,
+  "wall_s": 40.98713827133179,
+  "ncores": 48
+}

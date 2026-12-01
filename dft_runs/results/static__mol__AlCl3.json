@@ -1,0 +1,15 @@
+{
+  "id": "static__mol__AlCl3",
+  "kind": "static",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__AlCl3.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "AlCl3",
+  "energy": -14.7555088,
+  "wall_s": 30.940495014190674,
+  "ncores": 48
+}

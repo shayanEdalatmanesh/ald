@@ -1,0 +1,18 @@
+{
+  "id": "static__Al2O3_OH__ZrCl4__011",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__ZrCl4__011.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "ZrCl4",
+  "mlip_id": "Al2O3_OH__ZrCl4__011",
+  "rank": 1,
+  "energy": -809.4170503,
+  "wall_s": 335.5936508178711,
+  "ncores": 48
+}

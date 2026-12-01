@@ -1,0 +1,15 @@
+{
+  "id": "static__mol__TiCl4",
+  "kind": "static",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TiCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "TiCl4",
+  "energy": -23.3198358,
+  "wall_s": 41.021146297454834,
+  "ncores": 48
+}

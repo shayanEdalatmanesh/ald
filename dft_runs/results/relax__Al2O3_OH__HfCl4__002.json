@@ -1,0 +1,18 @@
+{
+  "id": "relax__Al2O3_OH__HfCl4__002",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__002.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "HfCl4",
+  "mlip_id": "Al2O3_OH__HfCl4__002",
+  "rank": 0,
+  "energy": -811.46370291,
+  "wall_s": 9390.512746095657,
+  "ncores": 48
+}

@@ -1,0 +1,18 @@
+{
+  "id": "static__Al2O3_OH__HfCl4__001",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__HfCl4__001.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "HfCl4",
+  "mlip_id": "Al2O3_OH__HfCl4__001",
+  "rank": 3,
+  "energy": -810.88999037,
+  "wall_s": 325.93274450302124,
+  "ncores": 48
+}

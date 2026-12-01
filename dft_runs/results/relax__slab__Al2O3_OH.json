@@ -1,0 +1,15 @@
+{
+  "id": "relax__slab__Al2O3_OH",
+  "kind": "relax",
+  "system": "slab",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/slab__Al2O3_OH.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "energy": -783.98183882,
+  "wall_s": 1586.7494328022003,
+  "ncores": 48
+}

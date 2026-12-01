@@ -1,0 +1,18 @@
+{
+  "id": "relax__Cu111__HfCl4__004",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "structures/mlip/restart__Cu111__HfCl4__004.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "precursor": "HfCl4",
+  "mlip_id": "Cu111__HfCl4__004",
+  "rank": 0,
+  "energy": -281.18021402,
+  "wall_s": 3219.630516767502,
+  "ncores": 48
+}

@@ -1,0 +1,15 @@
+{
+  "id": "relax__mol__TiCl4",
+  "kind": "relax",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TiCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "TiCl4",
+  "energy": -23.32144733,
+  "wall_s": 50.95595669746399,
+  "ncores": 48
+}

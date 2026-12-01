@@ -1,0 +1,18 @@
+{
+  "id": "static__Al2O3_OH__AlCl3__018",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__AlCl3__018.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "AlCl3",
+  "mlip_id": "Al2O3_OH__AlCl3__018",
+  "rank": 0,
+  "energy": -801.04799729,
+  "wall_s": 316.5613763332367,
+  "ncores": 48
+}

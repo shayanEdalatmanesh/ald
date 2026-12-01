@@ -1,0 +1,15 @@
+{
+  "id": "relax__mol__HfCl4",
+  "kind": "relax",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__HfCl4.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "HfCl4",
+  "energy": -26.3708812,
+  "wall_s": 61.85502338409424,
+  "ncores": 48
+}

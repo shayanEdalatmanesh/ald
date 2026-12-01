@@ -1,0 +1,18 @@
+{
+  "id": "static__Al2O3_OH__TMA__017",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Al2O3_OH__TMA__017.extxyz",
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "surface": "Al2O3_OH",
+  "precursor": "TMA",
+  "mlip_id": "Al2O3_OH__TMA__017",
+  "rank": 1,
+  "energy": -847.88430644,
+  "wall_s": 525.826854467392,
+  "ncores": 48
+}

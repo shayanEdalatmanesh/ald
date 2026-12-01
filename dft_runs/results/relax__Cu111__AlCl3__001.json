@@ -1,0 +1,18 @@
+{
+  "id": "relax__Cu111__AlCl3__001",
+  "kind": "relax",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__AlCl3__001.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "precursor": "AlCl3",
+  "mlip_id": "Cu111__AlCl3__001",
+  "rank": 0,
+  "energy": -269.91739485,
+  "wall_s": 8213.300701141357,
+  "ncores": 48
+}

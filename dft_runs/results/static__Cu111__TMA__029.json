@@ -1,0 +1,18 @@
+{
+  "id": "static__Cu111__TMA__029",
+  "kind": "static",
+  "system": "ads",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/Cu111__TMA__029.extxyz",
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "surface": "Cu111",
+  "precursor": "TMA",
+  "mlip_id": "Cu111__TMA__029",
+  "rank": 0,
+  "energy": -317.81780208,
+  "wall_s": 1736.4623391628265,
+  "ncores": 48
+}

@@ -1,0 +1,15 @@
+{
+  "id": "static__mol__TMA",
+  "kind": "static",
+  "system": "mol",
+  "structure": "/scratch/shayaned/aldProject/ald/ald-screen/structures/mlip/mol__TMA.extxyz",
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "precursor": "TMA",
+  "energy": -63.74423086,
+  "wall_s": 33.0336709022522,
+  "ncores": 48
+}
