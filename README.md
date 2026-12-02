@@ -1,4 +1,4 @@
-# Can a universal MLIP screen ALD precursors? MACE-MP-0 vs DFT on Al₂O₃ and Cu
+# Molecular precursors on Al₂O₃ and Cu (MACE-MP-0 vs. DFT)
 
 A small, end-to-end screening funnel for atomic layer deposition (ALD) chemistry: random
 adsorption sampling, relaxation with a universal machine-learned interatomic potential (MLIP),
